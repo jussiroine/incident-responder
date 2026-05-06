@@ -1,0 +1,21 @@
+{
+  "id": "INC-2026-0417",
+  "title": "Anomalous mass file download from SharePoint",
+  "severity": "medium",
+  "category": "Exfiltration",
+  "status": "active",
+  "createdDateTime": "2026-05-06T06:02:09Z",
+  "description": "User downloaded 412 files (~3.8 GB) from the 'Finance — Confidential' SharePoint site over 14 minutes. Volume exceeds the user's 90-day baseline by 22x. Activity originated from a corporate-managed device on the corporate network during business hours.",
+  "evidence": [
+    {
+      "type": "userEvidence",
+      "user_principal_name": "bob.virtanen@contoso.fi",
+      "detail": "412 files / 3.8 GB downloaded in 14 minutes"
+    },
+    {
+      "type": "deviceEvidence",
+      "device_id": "DEV-LAPTOP-117",
+      "detail": "compliant=false at time of activity, risk_level=high"
+    }
+  ]
+}

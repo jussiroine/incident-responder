@@ -1,0 +1,21 @@
+{
+  "id": "INC-2026-0421",
+  "title": "Atypical travel — sign-in from FI followed by RU within 13 minutes",
+  "severity": "high",
+  "category": "InitialAccess",
+  "status": "active",
+  "createdDateTime": "2026-05-06T10:42:11Z",
+  "description": "Identity Protection flagged an atypical-travel risk event for charlie.makela@contoso.fi. A successful sign-in from Helsinki, FI was followed 13 minutes later by a successful sign-in from Moscow, RU using a known anonymizer IP. The user has 5 risky sign-ins in the past 30 days and is not registered for MFA.",
+  "evidence": [
+    {
+      "type": "userEvidence",
+      "user_principal_name": "charlie.makela@contoso.fi",
+      "detail": "5 risky sign-ins / 30d, no MFA"
+    },
+    {
+      "type": "ipEvidence",
+      "identifier": "5.45.x.x",
+      "detail": "anonymizer / Tor exit node, geolocated RU"
+    }
+  ]
+}

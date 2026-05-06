@@ -1,0 +1,21 @@
+{
+  "id": "INC-2026-0419",
+  "title": "Consent grant to unverified third-party app with high-risk scopes",
+  "severity": "high",
+  "category": "CredentialAccess",
+  "status": "active",
+  "createdDateTime": "2026-05-06T08:17:44Z",
+  "description": "A user granted consent to an unverified multi-tenant application 'DocuViewer Pro' requesting Mail.Read, Files.Read.All, and offline_access. The publisher is not Microsoft-verified. Consent occurred from a previously-unseen browser fingerprint shortly after the user clicked a link in an external email.",
+  "evidence": [
+    {
+      "type": "userEvidence",
+      "user_principal_name": "charlie.makela@contoso.fi",
+      "detail": "consent originator"
+    },
+    {
+      "type": "oauthApplicationEvidence",
+      "grant_id": "GRANT-9F2A",
+      "detail": "DocuViewer Pro — unverified publisher, requested Mail.Read + Files.Read.All"
+    }
+  ]
+}
